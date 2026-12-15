@@ -1,0 +1,8 @@
+{
+  "name": "obsidian-quantum-worker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev":"wrangler dev --ip 0.0.0.0 --port 8787", "typecheck":"tsc --noEmit", "deploy":"wrangler deploy"},
+  "devDependencies": {"@cloudflare/workers-types":"^5.20261214.1", "typescript":"~5.7.2", "wrangler":"^4.53.0"}
+}

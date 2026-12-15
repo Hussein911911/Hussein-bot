@@ -1,0 +1,17 @@
+name = "obsidian-quantum-worker"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[triggers]
+crons = ["*/1 * * * *"]
+
+[vars]
+BYBIT_BASE_URL = "https://api-testnet.bybit.com"
+BYBIT_RECV_WINDOW = "5000"
+AI_API_URL = "https://api.openai.com/v1/chat/completions"
+FRONTEND_ORIGIN = "http://localhost:5173"
+
+# Configure secrets with `wrangler secret put`:
+# BYBIT_API_KEY, BYBIT_API_SECRET, SUPABASE_SERVICE_ROLE_KEY, AI_API_KEY,
+# SUPABASE_ANON_KEY

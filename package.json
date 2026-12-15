@@ -1,0 +1,12 @@
+{
+  "name": "obsidian-quantum-terminal",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["frontend", "worker"],
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "dev:worker": "npm run dev --workspace worker",
+    "build": "npm run build --workspace frontend && npm run typecheck --workspace worker",
+    "typecheck": "npm run typecheck --workspace worker"
+  }
+}
